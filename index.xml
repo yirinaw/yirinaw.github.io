@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Yirina Wang</title>
+    <link>https://yirinaw.github.io/</link>
+    <description>Recent content on Yirina Wang</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <atom:link href="https://yirinaw.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>About Me</title>
+      <link>https://yirinaw.github.io/about/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yirinaw.github.io/about/</guid>
+      <description>&lt;h3 id=&#34;hello-i-am-yirina-wang-a-sophomore-stuyding-data-science-at-uc-berkeley-i-have-experience-in-python-java-and-r&#34;&gt;Hello! I am Yirina Wang, a Sophomore stuyding Data Science at UC Berkeley! I have experience in Python, Java, and R.&lt;/h3&gt;</description>
+    </item>
+    <item>
+      <title>Experience</title>
+      <link>https://yirinaw.github.io/experience/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yirinaw.github.io/experience/</guid>
+      <description>&lt;h3 id=&#34;ml-intern--ixi-technology&#34;&gt;ML Intern — IXI Technology&lt;/h3&gt;
+&lt;p&gt;Cleaned and matched 300,000+ sensor outputs from two asynchronous Radio Frequency systems with a timestamp-based signal matching algorithm, supporting experimentation by the engineering team.
+Engineered a full end-to-end machine learning pipeline using Python and PyTorch, processing raw Radio Frequency signal features and trained a 3-layer MLP model on the matched dataset.
+Achieved 87% accuracy and real-time drone identification tasks across 11 distinct drone types; the model is scheduled for use in upcoming drone conventions.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Projects</title>
+      <link>https://yirinaw.github.io/projects/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yirinaw.github.io/projects/</guid>
+      <description>&lt;h3 id=&#34;pricing-scraper&#34;&gt;Pricing Scraper&lt;/h3&gt;
+&lt;p&gt;Built a Python scraper using Selenium + BeautifulSoup that tracks LLM API pricing across providers.&lt;/p&gt;
+&lt;h3 id=&#34;skate-analyzer&#34;&gt;Skate Analyzer&lt;/h3&gt;
+&lt;p&gt;Unity + C# project that analyzes skating motion using microcontroller sensor data.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
